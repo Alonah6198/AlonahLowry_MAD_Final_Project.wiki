@@ -5,3 +5,7 @@ $ git clone https://github.com/Alonah6198/AlonahLowry_MAD_Final_Project.wiki.git
 
 ### For this project, I will create an Android app that will identify which dishes do not contain peanuts and tree nuts offered at Epcot's Flower Garden Festival for 2026.
 
+### Wiki Component
+1. Before downloading Android Studio 2, first install Java SE Development Kit 8 (JDK) or the latest version of JDK: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+2. Use this link to download Android Studio 2 and follow the installation prompts: http://developer.android.com/sdk/index.html
