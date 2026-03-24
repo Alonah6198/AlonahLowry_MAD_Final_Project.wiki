@@ -9,3 +9,9 @@ $ git clone https://github.com/Alonah6198/AlonahLowry_MAD_Final_Project.wiki.git
 1. Before downloading Android Studio 2, first install Java SE Development Kit 8 (JDK) or the latest version of JDK: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 2. Use this link to download Android Studio 2 and follow the installation prompts: http://developer.android.com/sdk/index.html
+
+3. After installation, adjust the settings and options to your preference.
+
+4. Create an Android Virtual Device (AVD) by clicking on "Start a new Android Studio project".
+
+5. 
