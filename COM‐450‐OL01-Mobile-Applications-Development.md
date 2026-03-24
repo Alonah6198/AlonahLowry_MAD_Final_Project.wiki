@@ -14,4 +14,6 @@ $ git clone https://github.com/Alonah6198/AlonahLowry_MAD_Final_Project.wiki.git
 
 4. Create an Android Virtual Device (AVD) by clicking on "Start a new Android Studio project".
 
-5. 
+5. Click on the type of virtual device and activity you would like to do and click Next.
+
+6. Name your project, select the SDK (Android version) you would like to use, choose the building configuration language, and click Finish.
