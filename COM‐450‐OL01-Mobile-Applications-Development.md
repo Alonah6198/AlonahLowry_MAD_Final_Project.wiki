@@ -20,7 +20,7 @@ $ git clone https://github.com/Alonah6198/AlonahLowry_MAD_Final_Project.wiki.git
 
 
 
-# March 26, 2026 Update
+## March 26, 2026 Update
 Here is a wireframe of my application on pencil and paper:
 ![alt](url)
 [Handwritten_2026-03-26_215851.pdf](https://github.com/user-attachments/files/26292724/Handwritten_2026-03-26_215851.pdf)
